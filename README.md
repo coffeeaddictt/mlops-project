@@ -120,8 +120,3 @@ Le workflow GitHub Actions suit la logique suivante :
 
 - Dans un contexte réel, on pourrait conserver les 16 classes MBTI au lieu de réduire en binaire.
 - Pour un rendu GitHub final, il faudra remplacer les secrets Docker Hub dans GitHub Actions.
-
-## 10. Auteurs
-
-- Nom / prénom : Sanae [à compléter]
-- URL du dépôt Git : [à compléter]
