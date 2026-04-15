@@ -1,0 +1,17 @@
+GET /health
+{
+  "status": "ok",
+  "model_loaded": true,
+  "model_path": "model.pkl"
+}
+
+POST /predict
+{
+  "input_text": "I usually need time alone to recharge, I prefer calm evenings and I enjoy reading quietly at home.",
+  "cleaned_text": "i usually need time alone to recharge i prefer calm evenings and i enjoy reading quietly at home",
+  "prediction": "introvert",
+  "scores": {
+    "extrovert": 0.3211,
+    "introvert": 0.6789
+  }
+}
