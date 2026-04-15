@@ -1,0 +1,19 @@
+Dataset loaded: 2051 rows
+Train rows: 1640
+Test rows: 411
+Accuracy: 0.8321
+F1 macro: 0.7681
+
+Classification report:
+
+              precision    recall  f1-score   support
+
+   extrovert       0.62      0.67      0.65        94
+   introvert       0.90      0.88      0.89       317
+
+    accuracy                           0.83       411
+   macro avg       0.76      0.78      0.77       411
+weighted avg       0.84      0.83      0.83       411
+
+Model saved to: /mnt/data/personality_detection_mlops_project_kaggle/models/model.pkl
+Metrics saved to: /mnt/data/personality_detection_mlops_project_kaggle/models/metrics.json
