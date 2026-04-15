@@ -118,7 +118,6 @@ Le workflow GitHub Actions suit la logique suivante :
 
 ## 9. Remarques
 
-- Le projet est volontairement simple et propre pour rester cohérent avec un mini projet MLOps.
 - Dans un contexte réel, on pourrait conserver les 16 classes MBTI au lieu de réduire en binaire.
 - Pour un rendu GitHub final, il faudra remplacer les secrets Docker Hub dans GitHub Actions.
 
